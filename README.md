@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/thesua7">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=00E5CC&center=true&vCenter=true&width=640&lines=4%2B+years+shipping+Flutter+%26+native+apps;9%2B+apps+live+on+App+Store+%26+Google+Play;Offline-first+apps+for+15K%2B+daily+users;Kotlin+%C2%B7+Swift+%C2%B7+Dart+%C2%B7+Clean+Architecture;Open+to+remote+roles" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=00E5CC&center=true&vCenter=true&width=640&lines=Shipping+Flutter+%26+native+mobile+apps;Live+on+App+Store+%26+Google+Play;Offline-first+apps+that+work+anywhere;Kotlin+%C2%B7+Swift+%C2%B7+Dart+%C2%B7+Clean+Architecture;Open+to+remote+roles" alt="Typing intro" />
   </a>
 </p>
 
@@ -21,12 +21,12 @@
 
 ## About
 
-I build Flutter and native mobile apps that people rely on every day: field-sales apps used by 15K+ reps, restaurant ordering systems, booking marketplaces and learning platforms, shipped for clients in Denmark, the USA and the UK.
+I build Flutter and native mobile apps that people rely on every day: field-sales apps, restaurant ordering systems, booking marketplaces and learning platforms, for clients at home and abroad.
 
 | | |
 |---|---|
 | **Focus** | Mobile architecture, offline-first sync, reusable foundations, store releases |
-| **Leading** | A remote team of 4 (QA, product, two full-stack engineers) |
+| **Leading** | Remote, cross-functional mobile teams |
 | **Native** | Kotlin / Jetpack Compose and Swift / SwiftUI |
 | **Workflow** | AI-assisted development with Claude Code and Cursor, verified by Patrol and Maestro tests |
 | **Status** | Open to remote roles |
@@ -85,7 +85,7 @@ Unit, widget &amp; integration tests · Patrol · Maestro · XCTest · JUnit · 
   <tr>
     <td width="50%" valign="top">
       <h3>Grill Spyddet</h3>
-      Customer ordering and staff merchant apps for a restaurant in Denmark: menu customisation, coupons, loyalty points, two languages, light/dark themes.
+      Customer ordering and staff merchant apps for a restaurant: menu customisation, coupons, loyalty points, two languages, light/dark themes.
       <br/><br/>
       <a href="https://apps.apple.com/us/app/grill-spyddet/id6819719764"><img src="https://img.shields.io/badge/App%20Store-0d1117?style=flat-square&logo=apple&logoColor=white" /></a>
       <a href="https://play.google.com/store/apps/details?id=com.grillspyddet.customer"><img src="https://img.shields.io/badge/Google%20Play-0d1117?style=flat-square&logo=googleplay&logoColor=00e5cc" /></a>
@@ -174,8 +174,8 @@ Unit, widget &amp; integration tests · Patrol · Maestro · XCTest · JUnit · 
 <summary><b>Mobile Engineer &amp; Team Lead</b> · Freelance / Contract · 2022 – present</summary>
 <br/>
 
-- Lead a remote team of 4 for a Danish client: hiring, planning and stakeholder reporting.
-- Built 9 Flutter apps for clients in Denmark, the USA and the UK, 5 live on both stores.
+- Lead a remote, cross-functional team: hiring, planning and stakeholder reporting.
+- Build and ship Flutter apps for international clients on both stores.
 
 </details>
 
@@ -183,9 +183,9 @@ Unit, widget &amp; integration tests · Patrol · Maestro · XCTest · JUnit · 
 <summary><b>Software Engineer</b> · Riseup Labs · 2026</summary>
 <br/>
 
-- Led a 2-person mobile team on an enterprise field-sales app used by 15K+ people daily; maintained V1, then rebuilt it as V2.
+- Led the mobile team on an enterprise field-sales app; maintained V1, then rebuilt it as V2.
 - Designed an offline sync engine (Drift / SQLite, transactional outbox, idempotency keys) so no order is lost or duplicated.
-- Built a white-label Flutter foundation that let four business units ship from one codebase.
+- Built a white-label Flutter foundation so multiple business units ship from one codebase.
 
 </details>
 
@@ -193,7 +193,7 @@ Unit, widget &amp; integration tests · Patrol · Maestro · XCTest · JUnit · 
 <summary><b>Software Engineer</b> · IAK Global Consulting · 2024 – 2025</summary>
 <br/>
 
-- Shipped 4+ Flutter apps across learning, HR, recruitment and service marketplaces.
+- Shipped Flutter apps across learning, HR, recruitment and service marketplaces.
 - Built shared modules for auth, networking, routing and persistence, plus real-time tracking with WebSockets and Google Maps.
 
 </details>
