@@ -37,11 +37,18 @@ I build Flutter and native mobile apps that people rely on every day: field-sale
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,java,swift,androidstudio,xcode,firebase,sqlite&theme=dark" alt="Mobile stack" />
+    <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,java,swift,androidstudio,firebase,sqlite&theme=dark" alt="Mobile stack" />
   </a>
   <br/>
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=git,github,githubactions,postman,figma,vscode,python,mysql&theme=dark" alt="Tools" />
+  </a>
+</p>
+
+<p align="center"><b>Also work with</b></p>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=nextjs,nestjs,postgres,docker&theme=dark" alt="Next.js, NestJS, PostgreSQL, Docker" />
   </a>
 </p>
 
@@ -219,9 +226,6 @@ Unit, widget &amp; integration tests · Patrol · Maestro · XCTest · JUnit · 
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=thesua7&theme=github_dark" height="170" alt="Top languages" />
 </p>
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/00c4ad/thesua7" alt="Contribution calendar" width="100%" />
-</p>
 
 ---
 
