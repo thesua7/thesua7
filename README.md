@@ -86,64 +86,6 @@ Unit, widget &amp; integration tests · Patrol · Maestro · XCTest · JUnit · 
 
 ---
 
-## Shipped apps
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Grill Spyddet</h3>
-      Customer ordering and staff merchant apps for a restaurant: menu customisation, coupons, loyalty points, two languages, light/dark themes.
-      <br/><br/>
-      <a href="https://apps.apple.com/us/app/grill-spyddet/id6819719764"><img src="https://img.shields.io/badge/App%20Store-0d1117?style=flat-square&logo=apple&logoColor=white" /></a>
-      <a href="https://play.google.com/store/apps/details?id=com.grillspyddet.customer"><img src="https://img.shields.io/badge/Google%20Play-0d1117?style=flat-square&logo=googleplay&logoColor=00e5cc" /></a>
-      <br/><sub>Flutter · Riverpod · Firebase</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Doorap</h3>
-      Home-services marketplace with customer and business apps, real-time job tracking, WebSocket chat, payments and an AI assistant.
-      <br/><br/>
-      <a href="https://apps.apple.com/app/doorap/id6740035750"><img src="https://img.shields.io/badge/App%20Store-0d1117?style=flat-square&logo=apple&logoColor=white" /></a>
-      <a href="https://play.google.com/store/apps/details?id=com.doorap.customer"><img src="https://img.shields.io/badge/Google%20Play-0d1117?style=flat-square&logo=googleplay&logoColor=00e5cc" /></a>
-      <br/><sub>Flutter · BLoC · WebSockets</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>CaNexo</h3>
-      Two-sided driver and workshop marketplace: map search, slot booking, reviews and a business dashboard in one app.
-      <br/><br/>
-      <a href="https://apps.apple.com/us/app/canexo/id6829225281"><img src="https://img.shields.io/badge/App%20Store-0d1117?style=flat-square&logo=apple&logoColor=white" /></a>
-      <br/><sub>Flutter · Maps · Push notifications</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>UCEP Skills Academy</h3>
-      Learning platform with video courses, progress tracking and certificates.
-      <br/><br/>
-      <a href="https://apps.apple.com/sg/app/ucep-skills-academy/id6743678897"><img src="https://img.shields.io/badge/App%20Store-0d1117?style=flat-square&logo=apple&logoColor=white" /></a>
-      <a href="https://play.google.com/store/apps/details?id=com.ucep.bd"><img src="https://img.shields.io/badge/Google%20Play-0d1117?style=flat-square&logo=googleplay&logoColor=00e5cc" /></a>
-      <br/><sub>Flutter · GetX</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>TimeVisions</h3>
-      Time tracking for field crews: GPS clock-in, job checklists with photos, hours, payroll and absence.
-      <br/><br/>
-      <a href="https://play.google.com/store/apps/details?id=com.appvisions.timevisions"><img src="https://img.shields.io/badge/Google%20Play-0d1117?style=flat-square&logo=googleplay&logoColor=00e5cc" /></a>
-      <br/><sub>Flutter · GPS</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Puffs'n'Stuff Merchant</h3>
-      Staff app for a food chain: live order dashboard, walk-in ordering, QR scanning and receipt printing.
-      <br/><br/>
-      <a href="https://play.google.com/store/apps/details?id=com.appvision.puffsnstuffmerchant"><img src="https://img.shields.io/badge/Google%20Play-0d1117?style=flat-square&logo=googleplay&logoColor=00e5cc" /></a>
-      <br/><sub>Flutter · QR · Printing</sub>
-    </td>
-  </tr>
-</table>
-
----
-
 ## Open-source projects
 
 <table>
@@ -169,6 +111,23 @@ Unit, widget &amp; integration tests · Patrol · Maestro · XCTest · JUnit · 
       <a href="https://github.com/thesua7/g_maps_playground"><b>g_maps_playground</b></a>
       <br/>Google Maps experiments in Flutter.
       <br/><sub>Flutter · Google Maps</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Currently learning
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Computer graphics engineering</b>
+      <br/>Rendering, shaders and GPU-driven visuals for mobile, from particle systems to real-time effects.
+    </td>
+    <td width="50%" valign="top">
+      <b>Mobile system design</b>
+      <br/>Designing large mobile apps end to end: sync, caching, modularisation, scaling and trade-offs.
     </td>
   </tr>
 </table>
