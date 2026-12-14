@@ -1,195 +1,63 @@
-<!-- ================== HEADER ================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0b3d3a,100:00e5cc&height=200&section=header&text=Sams%20Uddin%20Ahamed&fontSize=46&fontColor=f0f6fc&fontAlignY=36&desc=Mobile%20Software%20Engineer%20%C2%B7%20Flutter%20%C2%B7%20Android%20%C2%B7%20iOS&descSize=18&descAlignY=58&descColor=c9d1d9&animation=fadeIn" alt="Sams Uddin Ahamed" width="100%" />
+  <img src="./assets/hero.svg" alt="Sams Uddin Ahamed, Mobile Software Engineer" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/thesua7">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=00E5CC&center=true&vCenter=true&width=640&lines=Shipping+Flutter+%26+native+mobile+apps;Live+on+App+Store+%26+Google+Play;Offline-first+apps+that+work+anywhere;Kotlin+%C2%B7+Swift+%C2%B7+Dart+%C2%B7+Clean+Architecture;Open+to+remote+roles" alt="Typing intro" />
-  </a>
+  <a href="mailto:thesua711@gmail.com">Email</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.linkedin.com/in/sams-uddin-ahamed-13b9b7135/">LinkedIn</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.behance.net/thesua7">Behance</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.leetcode.com/thesua7">LeetCode</a>
 </p>
+
+<br/>
+
+I build mobile apps with Flutter, Kotlin and Swift, and I care most about the parts users never see: how data moves, how an app recovers when the network drops, and how a codebase stays easy to change.
+
+Lately I've been going deeper in two directions.
 
 <p align="center">
-  <a href="mailto:thesua711@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=00e5cc" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/sams-uddin-ahamed-13b9b7135/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00e5cc" alt="LinkedIn" /></a>
-  <a href="https://www.behance.net/thesua7"><img src="https://img.shields.io/badge/Behance-0d1117?style=for-the-badge&logo=behance&logoColor=00e5cc" alt="Behance" /></a>
-  <a href="https://www.leetcode.com/thesua7"><img src="https://img.shields.io/badge/LeetCode-0d1117?style=for-the-badge&logo=leetcode&logoColor=00e5cc" alt="LeetCode" /></a>
-  <img src="https://img.shields.io/badge/Dhaka%20·%20UTC%2B6-0d1117?style=for-the-badge&logo=googlemaps&logoColor=00e5cc" alt="Dhaka, UTC+6" />
+  <img src="./assets/now.svg" alt="Now learning: computer graphics engineering and mobile system design" width="100%" />
 </p>
 
----
+<br/>
 
-## About
+### Stack
 
-I build Flutter and native mobile apps that people rely on every day: field-sales apps, restaurant ordering systems, booking marketplaces and learning platforms, for clients at home and abroad.
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,swift,java,androidstudio,firebase,sqlite&theme=dark&perline=8" alt="Flutter, Dart, Kotlin, Swift, Java, Android Studio, Firebase, SQLite" />
+</p>
+
+<sub>ALSO WORK WITH</sub>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nextjs,nestjs,postgres,docker,git,github,figma&theme=dark&perline=8" alt="Next.js, NestJS, PostgreSQL, Docker, Git, GitHub, Figma" height="40" />
+</p>
+
+<sub>Clean Architecture · MVVM · MVI · BLoC · Riverpod · Jetpack Compose · SwiftUI · Drift · Room · REST · WebSockets · CI/CD</sub>
+
+<br/>
+
+### Open source
+
+| Project | What it is |
+|---|---|
+| [**SalahReminder-Swift**](https://github.com/thesua7/SalahReminder-Swift) | Native iOS app with Live Activities, Dynamic Island and widgets |
+| [**SalahReminder-Kotlin**](https://github.com/thesua7/SalahReminder-Kotlin) | The same app, native Android with Compose, WorkManager and Glance |
+| [**KmpPlayground**](https://github.com/thesua7/KmpPlayground) | Kotlin Multiplatform experiments |
+| [**g_maps_playground**](https://github.com/thesua7/g_maps_playground) | Google Maps experiments in Flutter |
+
+<br/>
+
+### Experience
 
 | | |
 |---|---|
-| **Focus** | Mobile architecture, offline-first sync, reusable foundations, store releases |
-| **Leading** | Remote, cross-functional mobile teams |
-| **Native** | Kotlin / Jetpack Compose and Swift / SwiftUI |
-| **Workflow** | AI-assisted development with Claude Code and Cursor, verified by Patrol and Maestro tests |
-| **Status** | Open to remote roles |
+| **Freelance & contract** · 2022 – now | Flutter apps for international clients; leading a remote team |
+| **Riseup Labs** · 2026 | Led mobile on an enterprise field-sales app, V1 to V2 |
+| **IAK Global Consulting** · 2024 – 2025 | Flutter apps across learning, HR and marketplaces |
+| **Karmasangsthan** · 2023 – 2024 | Native Android, Java to Kotlin migration |
 
----
-
-## Tech stack
+<br/>
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,java,swift,androidstudio,firebase,sqlite&theme=dark" alt="Mobile stack" />
-  </a>
-  <br/>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,githubactions,postman,figma,vscode,python,mysql&theme=dark" alt="Tools" />
-  </a>
+  <img src="https://streak-stats.demolab.com/?user=thesua7&hide_border=true&background=0b0f14&ring=00e5cc&fire=00e5cc&currStreakNum=f0f6fc&currStreakLabel=00e5cc&sideNums=f0f6fc&sideLabels=8b9a99&dates=5f7a78&stroke=1f2a35" alt="GitHub streak" />
 </p>
 
-<p align="center"><b>Also work with</b></p>
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nextjs,nestjs,postgres,docker&theme=dark" alt="Next.js, NestJS, PostgreSQL, Docker" />
-  </a>
-</p>
-
-<details>
-<summary><b>Architecture &amp; state</b></summary>
-<br/>
-
-Clean Architecture · Feature-first &amp; modular · MVVM · MVI · Repository pattern · Dependency injection · BLoC · Riverpod · Provider · GetX
-
-</details>
-
-<details>
-<summary><b>Offline &amp; data</b></summary>
-<br/>
-
-Offline-first design · Transactional outbox · Idempotent sync · Retry / backoff · Drift · SQLite · Room · DataStore · Caching &amp; pagination
-
-</details>
-
-<details>
-<summary><b>Platform, APIs &amp; delivery</b></summary>
-<br/>
-
-REST · WebSockets · Dio · Retrofit · JWT / OAuth / OTP / SSO · Firebase &amp; FCM · Google Maps &amp; GPS · CI/CD · Product flavours · Play Console · App Store Connect
-
-</details>
-
-<details>
-<summary><b>Testing &amp; AI tooling</b></summary>
-<br/>
-
-Unit, widget &amp; integration tests · Patrol · Maestro · XCTest · JUnit · Mockito · Claude Code · Cursor · MCP integrations · LLM API integration
-
-</details>
-
----
-
-## Open-source projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/thesua7/SalahReminder-Swift"><b>SalahReminder-Swift</b></a>
-      <br/>Prayer-time app built natively for iOS: Live Activities, Dynamic Island, WidgetKit, Core Location.
-      <br/><sub>Swift · SwiftUI · ActivityKit</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/thesua7/SalahReminder-Kotlin"><b>SalahReminder-Kotlin</b></a>
-      <br/>The same app built natively for Android: exact alarms, WorkManager and Glance widgets.
-      <br/><sub>Kotlin · Jetpack Compose · Hilt</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/thesua7/KmpPlayground"><b>KmpPlayground</b></a>
-      <br/>Experiments with Kotlin Multiplatform.
-      <br/><sub>Kotlin Multiplatform</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/thesua7/g_maps_playground"><b>g_maps_playground</b></a>
-      <br/>Google Maps experiments in Flutter.
-      <br/><sub>Flutter · Google Maps</sub>
-    </td>
-  </tr>
-</table>
-
----
-
-## Currently learning
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b>Computer graphics engineering</b>
-      <br/>Rendering, shaders and GPU-driven visuals for mobile, from particle systems to real-time effects.
-    </td>
-    <td width="50%" valign="top">
-      <b>Mobile system design</b>
-      <br/>Designing large mobile apps end to end: sync, caching, modularisation, scaling and trade-offs.
-    </td>
-  </tr>
-</table>
-
----
-
-## Experience
-
-<details open>
-<summary><b>Mobile Engineer &amp; Team Lead</b> · Freelance / Contract · 2022 – present</summary>
-<br/>
-
-- Lead a remote, cross-functional team: hiring, planning and stakeholder reporting.
-- Build and ship Flutter apps for international clients on both stores.
-
-</details>
-
-<details>
-<summary><b>Software Engineer</b> · Riseup Labs · 2026</summary>
-<br/>
-
-- Led the mobile team on an enterprise field-sales app; maintained V1, then rebuilt it as V2.
-- Designed an offline sync engine (Drift / SQLite, transactional outbox, idempotency keys) so no order is lost or duplicated.
-- Built a white-label Flutter foundation so multiple business units ship from one codebase.
-
-</details>
-
-<details>
-<summary><b>Software Engineer</b> · IAK Global Consulting · 2024 – 2025</summary>
-<br/>
-
-- Shipped Flutter apps across learning, HR, recruitment and service marketplaces.
-- Built shared modules for auth, networking, routing and persistence, plus real-time tracking with WebSockets and Google Maps.
-
-</details>
-
-<details>
-<summary><b>Android Engineer</b> · Karmasangsthan Limited · 2023 – 2024</summary>
-<br/>
-
-- Shipped a national labour-market Android app and migrated it from Java to Kotlin without breaking production.
-
-</details>
-
----
-
-## GitHub activity
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=thesua7&hide_border=true&background=0d1117&ring=00e5cc&fire=00e5cc&currStreakNum=f0f6fc&currStreakLabel=00e5cc&sideNums=f0f6fc&sideLabels=c9d1d9&dates=8b949e" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=thesua7&theme=github_dark" height="170" alt="GitHub stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=thesua7&theme=github_dark" height="170" alt="Top languages" />
-</p>
-
-
----
-
-<p align="center"><b>Build for reliability. Design for change. Keep the architecture understandable.</b></p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5cc,50:0b3d3a,100:0d1117&height=110&section=footer" alt="" width="100%" />
-</p>
+<p align="center"><sub>Build for reliability. Design for change. Keep the architecture understandable.</sub></p>
