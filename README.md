@@ -220,7 +220,7 @@ Unit, widget &amp; integration tests · Patrol · Maestro · XCTest · JUnit · 
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=thesua7&bg_color=0d1117&color=c9d1d9&line=00e5cc&point=f0f6fc&area=true&area_color=00e5cc&hide_border=true" alt="Contribution graph" width="100%" />
+  <img src="https://ghchart.rshah.org/00c4ad/thesua7" alt="Contribution calendar" width="100%" />
 </p>
 
 ---
